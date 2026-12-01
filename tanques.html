@@ -1,0 +1,139 @@
+<!DOCTYPE html> <!-- Indica documento HTML5 -->
+<html lang="es"> <!-- Idioma español -->
+<head> <!-- Metadatos y estilos -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanques | Moto Repuestos Daniel</title>
+    
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Contenido de la página de Tanques -->
+
+    <!-- CABECERA ROJA UNIFICADA -->
+    <header class="cabecera">
+        <nav class="menu-nav">
+            <a href="index.html#inicio" class="enlace-logo">
+                <img src="imagenes/logooriginal.jpeg" alt="Moto Repuestos Daniel" class="logo-perfil">
+                <span class="nombre-marca">MR DANIEL</span>
+            </a>
+            
+            <input type="checkbox" id="check">
+            <label for="check" class="check-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </label>  
+
+            <ul class="lista-menu">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#destacados">Destacados</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#catalogo-etiquetas" class="activo">Catálogo</a></li>
+                <li><a href="index.html#ubicacion">Ubicación</a></li>
+                <li><a href="index.html#contacto-libro">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL DE TANQUES -->
+    <main class="pagina-categoria"> <!-- Contenedor de la categoría -->
+        
+        <div class="barra-volver"> <!-- Botones superiores para navegar rápido -->
+            <a href="index.html#catalogo-etiquetas" class="btn-volver">
+                <i class="fas fa-arrow-left"></i> Volver a Categorías
+            </a>
+            <a href="accesorios.html" class="btn-volver">
+                Ir a Accesorios <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="titulo-seccion"> <!-- Título de la sección -->
+            <span class="subtitulo-rojo">Resistencia y estilo</span>
+            <h2>Catálogo de Tanques</h2>
+            <p>Opciones clásicas y deportivas con recubrimiento resistente</p>
+        </div>
+
+        <div class="catalogo-productos-grid"> <!-- Cuadrícula de tanques -->
+            
+            <!-- Tanque 1 -->
+            <div class="item-catalogo">
+                <img src="imagenes/tanques/tanque4.jpeg" alt="Tanque Deportivo Rojo con Negro">
+                <div class="item-catalogo-info">
+                    <h3>Tanque Deportivo Azul</h3>
+                    <span class="precio-pieza">$60.00</span>
+                    <p>Acabado en azul eléctrico con protección anticorrosiva y excelente capacidad.</p>
+                    <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                        <i class="fas fa-envelope"></i> Consultar disponibilidad
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tanque 2 -->
+            <div class="item-catalogo">
+                <img src="imagenes/tanques/tanque3.jpeg" alt="Tanque Deportivo Rojo">
+                <div class="item-catalogo-info">
+                    <h3>Tanque Deportivo Rojo</h3>
+                    <span class="precio-pieza">$60.00</span>
+                    <p>Líneas deportivas y pintura resistente para destacar en cualquier ruta.</p>
+                    <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                        <i class="fas fa-envelope"></i> Consultar disponibilidad
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tanque 3 -->
+            <div class="item-catalogo">
+                <img src="imagenes/tanques/tanque2.jpeg" alt="Tanque Deportivo Negro">
+                <div class="item-catalogo-info">
+                    <h3>Tanque Deportivo Negro</h3>
+                    <span class="precio-pieza">$60.00</span>
+                    <p>Estilo sobrio y robusto con recubrimiento de larga duración.</p>
+                    <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                        <i class="fas fa-envelope"></i> Consultar disponibilidad
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tanque 4 -->
+            <div class="item-catalogo">
+                <img src="imagenes/tanques/tanque7.jpeg" alt="Tanque Clásico 150/200">
+                <div class="item-catalogo-info">
+                    <h3>Tanque Clásico</h3>
+                    <span class="precio-pieza">$60.00</span>
+                    <p>Ideal para modelos cotidianos que buscan un repuesto confiable y duradero.</p>
+                    <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                        <i class="fas fa-envelope"></i> Consultar disponibilidad
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER ROJO UNIFICADO -->
+    <footer class="footer">
+        <ul class="social-icon">
+            <li class="icon-elem"><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="icon"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li class="icon-elem"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="icon"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            <li class="icon-elem"><a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="icon"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+            <li class="icon-elem"><a href="index.html#contacto-libro" aria-label="Correo" class="icon"><ion-icon name="mail"></ion-icon></a></li>
+        </ul>
+
+        <ul class="menu">
+            <li class="menu-elem"><a href="index.html#inicio" class="menu-icon">Inicio</a></li>
+            <li class="menu-elem"><a href="index.html#catalogo-etiquetas" class="menu-icon">Catálogo</a></li>
+            <li class="menu-elem"><a href="cascos.html" class="menu-icon">Cascos</a></li>
+            <li class="menu-elem"><a href="index.html#ubicacion" class="menu-icon">Ubicación</a></li>
+        </ul>
+        
+        <p class="copyright-text">&copy; 2026 Moto Repuestos Daniel. Todos los derechos reservados.</p>
+    </footer>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moto Repuestos Daniel</title>
+    
+    <link rel="stylesheet" href="css/estilo.css"> 
+
+    <!-- Librería de íconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--  CABECERA  -->
+    <header class="cabecera">
+        <nav class="menu-nav">
+            <a href="#inicio" class="enlace-logo">
+                <img src="imagenes/Logo.jpeg" alt="Moto Repuestos Daniel" class="logo-perfil">
+            </a>
+            
+            <!-- Control de menú hamburguesa para celulares -->
+            <input type="checkbox" id="check">
+            <label for="check" class="check-btn" aria-label="Abrir menú"> 
+                <i class="fas fa-bars"></i> 
+            </label>  
+
+            <!-- Enlaces internos de navegación -->
+            <ul class="lista-menu">
+                <li><a href="#inicio" class="activo">Inicio</a></li>
+                <li><a href="#destacados">Destacados</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#catalogo-etiquetas">Catálogo</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
+                <li><a href="#contacto-libro">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN INICIO  -->
+    <section id="inicio" class="hero-section"> 
+        <div class="hero-content">
+            <span class="etiqueta-superior">Barquisimeto • Estado Lara</span>
+            <h1>Moto Repuestos <span>Daniel</span></h1> 
+            <p>Los mejores repuestos, tanques y accesorios de alta durabilidad para mantener tu moto siempre al 100%.</p>
+            <div class="hero-indicador">
+                <a href="#destacados" class="flecha-bajar" aria-label="Bajar a destacados">
+                    <span>Desliza para explorar</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!--  CARRUSEL DE DESTACADOS -->
+    <section id="destacados" class="carrusel-section">
+        <div class="titulo-seccion"> 
+            <span class="subtitulo-rojo">Lo más buscado</span>
+            <h2>Nuestros Productos Más Destacados</h2> 
+            <p>Una muestra de las piezas y repuestos más solicitados por nuestros clientes</p> 
+        </div>
+
+        <div class="tag-list"> <!-- Ventana visible del carrusel -->
+            <div class="inner"> <!-- Riel que se mueve; el script al final lo duplica solo para el bucle infinito -->
+
+                <div class="tag">
+                    <img src="imagenes/carrusel1.jpeg" alt="Neumáticos" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Neumáticos</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel2.png" alt="Personalización" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Personalización</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel3.png" alt="Partes" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Partes</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel4.png" alt="Repuestos" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Repuestos</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel5.jpeg" alt="Lubricante" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Lubricante</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel6.jpeg" alt="Cascos" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Cascos</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel7.jpeg" alt="Baterías" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Baterías</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel8.jpeg" alt="Tanques" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Tanques</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel9.jpeg" alt="Accesorios" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Accesorios</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel10.jpeg" alt="Eléctrico" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Bujias</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel11.jpg" alt="Bujías" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">electrico</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel12.webp" alt="Cascos" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Cascos</span>
+                </div>
+                <div class="tag">
+                    <img src="imagenes/carrusel13.jpeg" alt="Accesorios" class="bg">
+                    <div class="overlay"></div>
+                    <span class="text">Accesorios</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--  SOBRE NOSOTROS -->
+    <section id="nosotros" class="about-section"> 
+        <div class="about-grid">
+
+            <div class="about-imagen">
+                <img src="imagenes/familia.jpeg" alt="Familia Moto Repuestos Daniel">
+                <div class="insignia-experiencia">
+                    <i class="fas fa-heart"></i> Negocio Familiar
+                </div>
+            </div>
+
+            <div class="about-texto">
+                <span class="subtitulo-rojo">Nuestra Esencia</span>
+                <h2>Sobre Nosotros</h2>
+                <p>En <strong>Moto Repuestos Daniel</strong> nos apasiona el mundo de las dos ruedas. Nos especializamos en ofrecer repuestos de alta durabilidad, asesoramiento honesto y componentes confiables para que cada viaje sea seguro.</p>
+                
+                <!-- TENEMOS QUE CAMBIAR ESA FRASEEEE -->
+                <blockquote class="frase-motivadora">
+                    "Más que vender repuestos, impulsamos tus metas en cada camino; porque detrás de cada moto hay un sueño en marcha."
+                </blockquote>
+
+                <div class="about-botones">
+                    <a href="#contacto-libro" class="btn-primary"><i class="fas fa-envelope"></i> Escribir al Correo</a>
+                    <a href="https://wa.me/584125097676" target="_blank" rel="noopener noreferrer" class="btn-oscuro"><i class="fab fa-whatsapp"></i> WhatsApp Directo</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--- CATÁLOGO POR CATEGORÍAS -->
+    <!--  cada tarjeta abre su página HTML (cascos.html, electronica.html, xxx) y usa imagen de su carpeta -->
+    <section id="catalogo-etiquetas" class="categorias-section">
+        <div class="titulo-seccion">
+            <span class="subtitulo-rojo">Explora por Sección</span>
+            <h2>Nuestro Catálogo de Repuestos</h2>
+            <p>Selecciona la categoría que necesitas para ver todos los modelos disponibles</p>
+        </div>
+
+        <div class="etiquetas-grid">
+            
+            <a href="cascos.html" class="etiqueta-card">
+                <img src="imagenes/cascos/casco5.jpeg" alt="Cascos"> 
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Cascos</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+            <a href="electronica.html" class="etiqueta-card">
+                <img src="imagenes/electrico/mando.webp" alt="Electrónica"> 
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Electricidad</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+            <a href="moto.html" class="etiqueta-card">
+                <img src="imagenes/moto/arranquehorse.webp" alt="Moto"> 
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Moto</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+            <a href="motor.html" class="etiqueta-card">
+                <img src="imagenes/motor/kitcilidro.webp" alt="Motor">
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Motor</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+            <a href="tanques.html" class="etiqueta-card">
+                <img src="imagenes/tanques/tanque5.jpeg" alt="Tanques"> 
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Tanques</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+            <a href="accesorios.html" class="etiqueta-card">
+                <img src="imagenes/accesorios/kitmanilla.webp" alt="Accesorios">
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Accesorios</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+            <a href="luces.html" class="etiqueta-card">
+                <img src="imagenes/luces/stopmb.jpg" alt="Accesorios">
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Luces</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+            <a href="caucho.html" class="etiqueta-card">
+                <img src="imagenes/caucho/caucho trasero Firestone alix st 11090-16.jpeg" alt="Accesorios">
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Cauchos</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+            <a href="lubricante.html" class="etiqueta-card">
+                <img src="imagenes/lubricantes/a25.jpeg" alt="Accesorios">
+                <div class="etiqueta-overlay"></div>
+                <div class="etiqueta-info">
+                    <h3>Lubricante</h3>
+                    <span><i class="fas fa-hand-pointer"></i> Presiona para ver el catálogo</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!--  UBICACIÓN  -->
+    <section id="ubicacion" class="location-section">
+        <div class="titulo-seccion">
+            <span class="subtitulo-rojo">Tienda Física</span>
+            <h2>¿Dónde nos ubicamos?</h2>
+            <p>Visítanos en nuestra tienda física para recibir atención personalizada y entrega inmediata.</p>
+        </div>
+        
+        <div class="map-placeholder">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d490.99568012418985!2d-69.43754285402295!3d10.101914608757331!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1ses!2sve!4v1794384249707!5m2!1ses!2sve" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+            <div class="ubicacion-pie">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Barquisimeto, Estado Lara, Venezuela</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO CON LIBRO INTERACTIVO Y FORMULARIO  -->
+    <section id="contacto-libro" class="central-contacto"> 
+        <div class="titulo-seccion">
+            <span class="subtitulo-rojo">Atención Directa</span>
+            <h2>Escríbenos un Comentario</h2>
+            <p>Pasa el cursor sobre nuestro libro informativo y déjanos tu mensaje o consulta</p>
+        </div>
+
+        <div class="central-contenido">
+            
+            <!--  textos, horario e imágenes internas del libro -->
+            <div class="libro-contenedor">
+                <div class="libro">
+                    
+                    <div class="pagina-base">
+                        <img src="imagenes/logooriginal.jpeg" alt="Logo" class="libro-mini-logo">
+                        <h4>¡Gracias por preferirnos!</h4>
+                        <p>Atendemos pedidos al mayor y detal con envío y retiro en tienda.</p>
+                        <span class="libro-dato"><i class="fas fa-clock"></i> Lun - Sáb: 8:00 AM - 5:00 PM</span>
+                    </div>
+
+                    <div class="hoja-interna">
+                        <div class="cara-frente">
+                            <img src="imagenes/carrusel4.png" alt="Repuestos">
+                            <h4>Calidad Garantizada</h4>
+                            <p>Tanques, cascos, electrónica y partes de motor.</p>
+                        </div>
+                        <div class="cara-atras">
+                            <h4>¿Buscas una pieza?</h4>
+                            <p>Escríbenos en el formulario de al lado y te respondemos a la brevedad.</p>
+                        </div>
+                    </div>
+
+                    <div class="portada-libro">
+                        <div class="portada-frente">
+                            <img src="imagenes/familia.jpeg" alt="Familia Moto Repuestos Daniel">
+                            <div class="portada-texto">
+                                <span>GUÍA & ATENCIÓN</span>
+                                <h3>Moto Repuestos Daniel</h3>
+                                <small><i class="fas fa-hand-pointer"></i> Pasa el cursor para abrir</small>
+                            </div>
+                        </div>
+                        <div class="portada-atras">
+                            <h4>Nuestra Promesa</h4>
+                            <p>"Asesoría honesta y repuestos duraderos para cada ruta."</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <form class="form-correo" action="mailto:motorepuestosdaniel518@gmail.com" method="post" enctype="text/plain">
+                <h3>Envíanos tu Consulta</h3>
+                
+                <div class="campo-grupo">
+                    <label for="correo-cliente">Tu correo electrónico</label>
+                    <input type="email" id="correo-cliente" name="Correo del cliente" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="comentario-cliente">Tu comentario o consulta</label>
+                    <textarea id="comentario-cliente" name="Comentario" rows="4" placeholder="Escribe aquí qué pieza te gustó o tu consulta..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    <i class="fas fa-paper-plane"></i> Enviar Correo y Comentario
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER Y REDES SOCIALES -->
+    <footer id="contacto" class="footer">
+        <ul class="social-icon">
+            <li class="ion-elem"><a href="https://www.facebook.com/profile.php?id=61596604995176" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="icon"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li class="cicon-elem"><a href="https://www.instagram.com/moto_repuestosdanielca/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="icon"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            <li class="icon-elem"><a href="https://wa.me/584125097676" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="icon"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+            <li class="ion-elem"><a href=https://www.tiktok.com/@moto_repuestos0?_r=1&_t=ZS-9Bk45zm6NgE target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="icon"><ion-icon name="logo-tiktok"></ion-icon></a></li>
+            <li class="icon-elem"><a href="#contacto-libro" aria-label="Correo" class="icon"><ion-icon name="mail"></ion-icon></a></li>
+        </ul>
+
+        <ul class="menu">
+            <li class="menu-elem"><a href="#inicio" class="menu-icon">Inicio</a></li>
+            <li class="menu-elem"><a href="#destacados" class="menu-icon">Destacados</a></li>
+            <li class="menu-elem"><a href="#nosotros" class="menu-icon">Nosotros</a></li>
+            <li class="menu-elem"><a href="#catalogo-etiquetas" class="menu-icon">Catálogo</a></li>
+            <li class="menu-elem"><a href="#ubicacion" class="menu-icon">Ubicación</a></li>
+        </ul>
+        
+        <p class="copyright-text">&copy; 2026 Moto Repuestos Daniel. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Duplica automáticamente las tarjetas del carrusel para lograr el desplazamiento infinito sin repetir HTML -->
+    <script>
+        const rielCarrusel = document.querySelector('#destacados .inner');
+        if (rielCarrusel) {
+            rielCarrusel.innerHTML += rielCarrusel.innerHTML;
+        }
+    </script>
+
+    <!-- Íconos de Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

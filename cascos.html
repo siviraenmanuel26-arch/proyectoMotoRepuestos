@@ -1,0 +1,136 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascos | Moto Repuestos Daniel</title>
+    
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body> <!-- Contenido de la página cascos -->
+
+    <header class="cabecera">
+        <nav class="menu-nav">
+            <a href="index.html#inicio" class="enlace-logo">
+                <img src="imagenes/logooriginal.jpeg" alt="Moto Repuestos Daniel" class="logo-perfil">
+                <span class="nombre-marca">MR DANIEL</span>
+            </a>
+            
+            <input type="checkbox" id="check">
+            <label for="check" class="check-btn" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </label>  
+
+            <ul class="lista-menu">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#destacados">Destacados</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#catalogo-etiquetas" class="activo">Catálogo</a></li>
+                <li><a href="index.html#ubicacion">Ubicación</a></li>
+                <li><a href="index.html#contacto-libro">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+     <!-- CONTENIDO PRINCIPAL -->
+    <main class="pagina-categoria"> <!-- Contenedor de la categoría -->
+        
+        <div class="barra-volver"> <!-- Botones superiores para navegar rápido -->
+            <a href="index.html#catalogo-etiquetas" class="btn-volver">
+                <i class="fas fa-arrow-left"></i> Volver a Categorías
+            </a>
+            <a href="moto.html" class="btn-volver">
+                Ir a electricidad <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="titulo-seccion"> <!-- Título de la sección -->
+            <span class="subtitulo-rojo">Seguridad en cada ruta</span>
+            <h2>Catálogo de Línea de Cascos</h2>
+            <p>Protección certificada, confort y estilo aerodinámico para cada trayecto..</p>
+        </div>
+
+        <div class="catalogo-productos-grid"> <!-- Cuadrícula de cascos -->
+            
+            <!--  1 -->
+             <div class="item-catalogo">
+                   <img src="imagenes/cascos/casconegro.png" alt="Casco Integral Sport">
+                   <div class="item-catalogo-info">
+                        <h3>Casco Integral Matte Black</h3>
+                        <span class="precio-pieza">$35.00</span> 
+                        <p>Acabado negro mate sobrio con visor transparente de alta resistencia, ventilación frontal y acolchado interior desmontable..</p>
+                        <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                             <i class="fas fa-envelope"></i> Consultar disponibilidad
+                       </a>
+                </div>
+             </div>
+
+            <!-- Casco 2 -->
+             <div class="item-catalogo">
+                   <img src="imagenes/cascos/casconegrof.png" alt="Casco Integral Sport">
+                   <div class="item-catalogo-info">
+                        <h3>Casco Integral Dark Chrome</h3>
+                        <span class="precio-pieza">$35.00</span> 
+                        <p>Diseño urbano con visor oscuro tipo espejo anti-reflejos, ajuste ergonómico y calota aerodinámica de alto impacto.</p>
+                        <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                             <i class="fas fa-envelope"></i> Consultar disponibilidad
+                       </a>
+                </div>
+             </div>
+
+            <!-- Casco 3 -->
+           <div class="item-catalogo">
+                   <img src="imagenes/cascos/cascoblanco.png" alt="Casco Integral Sport">
+                   <div class="item-catalogo-info">
+                        <h3>Casco Integral Blanco Perlado</h3>
+                        <span class="precio-pieza">$35.00</span> 
+                        <p>Acabado blanco brillante con alerón trasero deportivo, visor polarizado y sistema de flujo de aire continuo.</p>
+                        <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                             <i class="fas fa-envelope"></i> Consultar disponibilidad
+                       </a>
+                </div>
+             </div>
+
+            <!-- Casco 4 -->
+             <div class="item-catalogo">
+                   <img src="imagenes/cascos/cascop.png" alt="Casco Integral Sport">
+                   <div class="item-catalogo-info">
+                        <h3>Casco Integral Racing GP</h3>
+                        <span class="precio-pieza">$35.00</span>
+                        <p>Gráficos deportivos de alto contraste en rojo y negro, spoiler aerodinámico e interior transpirable para mayor confort.</p>
+                        <a href="index.html#contacto-libro" class="btn-consultar-pieza">
+                             <i class="fas fa-envelope"></i> Consultar disponibilidad
+                       </a>
+                </div>
+             </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <ul class="social-icon">
+            <li class="icon-elem"><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="icon"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li class="icon-elem"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="icon"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            <li class="icon-elem"><a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="icon"><ion-icon name="logo-whatsapp"></ion-icon></a></li>
+            <li class="icon-elem"><a href="index.html#contacto-libro" aria-label="Correo" class="icon"><ion-icon name="mail"></ion-icon></a></li>
+        </ul>
+
+        <ul class="menu">
+            <li class="menu-elem"><a href="index.html#inicio" class="menu-icon">Inicio</a></li>
+            <li class="menu-elem"><a href="index.html#catalogo-etiquetas" class="menu-icon">Catálogo</a></li>
+            <li class="menu-elem"><a href="tanques.html" class="menu-icon">Tanques</a></li>
+            <li class="menu-elem"><a href="index.html#ubicacion" class="menu-icon">Ubicación</a></li>
+        </ul>
+        
+        <p class="copyright-text">&copy; 2026 Moto Repuestos Daniel. Todos los derechos reservados.</p>
+    </footer>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
