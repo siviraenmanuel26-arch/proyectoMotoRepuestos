@@ -118,69 +118,155 @@ body {
 }
 
 /* SECCIÓN INICIO */
-/* degradado de fondo y colores de texto de la portada */
-#inicio.hero-section {
-  width: 100%;
-  min-height: 100vh;
-  background: linear-gradient(145deg, #23272f 0%, #16181d 55%, #3b0811 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 92px 24px 24px;
-  text-align: center;
-  color: #ffffff;
-}
+/*  PORTADA  (PANTALLA COMPLETA + GIRO) */
+.portada-repuestos { /* Sección que ocupa el ancho y alto completo de la pantalla */
+  width: 100%; /* Abarca el 100% del ancho de la pantalla */
+  min-height: 100vh; /* Abarca el 100% del alto visible de la pantalla */
+  background: radial-gradient(circle at top right, rgba(133, 8, 5, 0.28), #0b0b0b 65%); /* Fondo oscuro con toque rojo vino */
+  border-bottom: 1px solid #1f1f1f; /* Línea divisoria inferior antes del carrusel */
+  display: flex; /* Centra el contenido vertical y horizontalmente */
+  align-items: center; /* Centra el contenido en el eje vertical */
+  justify-content: center; /* Centra el contenido en el eje horizontal */
+  padding: 50px 4%; /* Margen interior en toda la pantalla */
+  overflow: hidden; /* Evita que el giro de las imágenes genere barras de desplazamiento */
+} 
 
-.hero-content {
-  max-width: 840px;
-}
+.portada-repuestos-contenido { /* Contenedor interno que reparte el texto y las imágenes giratorias */
+  width: 100%; /* Usa todo el ancho disponible de la sección */
+  max-width: 1360px; /* Límite amplio para aprovechar pantallas grandes */
+  display: flex; /* Coloca texto a la izquierda e imágenes a la derecha en escritorio */
+  align-items: center; /* Alinea verticalmente el bloque de texto con las imágenes */
+  justify-content: space-between; /* Separa ambos bloques de forma equilibrada */
+  gap: 45px; /* Espacio entre el texto de la tienda y las imágenes giratorias */
+} /* Cierra .portada-bisuteria-contenido */
 
-.etiqueta-superior {
-  display: inline-block;
-  background-color: rgba(255, 255, 255, 0.12);
-  color: #ffd6de;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  padding: 8px 20px;
-  border-radius: 50px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  margin-bottom: 22px;
-}
+.portada-repuestos-texto { /* Columna de texto de la tienda de bisutería */
+  flex: 1; /* Permite ocupar el espacio disponible */
+  max-width: 560px; /* Mantiene una línea de lectura cómoda */
+} 
 
-.hero-content h1 {
-  font-family: 'Orbitron', sans-serif;
-  font-size: clamp(2.5rem, 6vw, 4.3rem);
-  color: #ffffff;
-  margin-bottom: 20px;
-  line-height: 1.15;
-}
+.subtitulo-repuestos { /* Etiqueta superior "TIENDA DE BISUTERÍA" */
+  display: inline-block; /* Permite aplicar margen inferior */
+  color: #ff4d4d; /* Rojo claro legible sobre fondo oscuro */
+  font-size: 0.85rem; /* Tamaño pequeño y elegante */
+  font-weight: 700; /* Negrita para destacar el nombre de la tienda */
+  letter-spacing: 3px; /* Separación entre letras */
+  margin-bottom: 14px; /* Espacio antes del título */
+} 
 
-.hero-content h1 span {
-  color: #ff3b5c;
-}
+.portada-repuestos-texto h2 { /* Título principal de la segunda portada */
+  font-size: clamp(2.2rem, 4vw, 3.4rem); /* Tamaño adaptable según el ancho de pantalla */
+  font-weight: 300; /* Estilo fino minimalista */
+  color: #ffffff; /* Texto en blanco puro */
+  line-height: 1.2; /* Altura de línea equilibrada */
+  margin-bottom: 18px; /* Espacio debajo del título */
+} 
 
-.hero-content p {
-  font-size: 1.2rem;
-  max-width: 650px;
-  margin: 0 auto 38px;
-  color: #e5e7eb;
-  line-height: 1.65;
-}
+.portada-repuestos-texto p { /* Párrafo descriptivo de la tienda de bisutería */
+  font-size: 1.08rem; /* Tamaño cómodo para lectura */
+  color: #cccccc; /* Gris claro sobre fondo oscuro */
+  line-height: 1.7; /* Espaciado entre líneas */
+  margin-bottom: 28px; /* Espacio antes del botón */
+} 
 
-.flecha-bajar {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  color: #ff6b85;
-  font-weight: 700;
-  font-size: 0.95rem;
-  transition: transform 0.3s ease;
-}
+.btn-secundario-repuestos { /* Botón de acción dentro de la sección de bisutería */
+  display: inline-block; /* Permite padding y bordes */
+  padding: 12px 28px; /* Relleno interno del botón */
+  background-color: #850805; /* Mismo color rojo vino de la marca */
+  color: #f9f6f0; /* Texto blanco crema */
+  border: 1px solid #850805; /* Borde rojo vino */
+  border-radius: 30px; /* Bordes redondeados tipo píldora */
+  font-size: 0.95rem; /* Tamaño de letra del botón */
+  letter-spacing: 1px; /* Ligera separación entre letras */
+  transition: all 0.3s ease; /* Suaviza el cambio de estilo al pasar el cursor */
+} 
 
-.flecha-bajar:hover {
-  transform: translateY(5px);
-}
+.btn-secundario-repuestos:hover { /* Efecto al pasar el cursor sobre el botón de bisutería */
+  background-color: transparent; /* Vuelve transparente el fondo */
+  border-color: #f9f6f0; /* Cambia el borde a blanco crema */
+} 
+
+.portada-repuestos-galeria { /* Contenedor que agrupa las imágenes giratorias */
+  flex: 1.2; /* Da un poco más de espacio a las imágenes en pantallas grandes */
+  display: flex; /* Acomoda los marcos giratorios en fila */
+  align-items: center; /* Centra verticalmente las imágenes */
+  justify-content: center; /* Centra horizontalmente las imágenes */
+  flex-wrap: wrap; /* Permite acomodar en varias filas si el espacio es menor */
+  gap: 32px; /* Separación entre cada imagen giratoria */
+} 
+
+.marco-giro { /* Marco circular que envuelve cada imagen que gira */
+  width: 210px; /* Ancho de cada marco giratorio */
+  height: 210px; /* Alto igual al ancho para mantener proporción circular */
+  border-radius: 50%; /* Forma circular */
+  overflow: hidden; /* Recorta la imagen dentro del círculo */
+  border: 3px solid #850805; /* Borde rojo vino alrededor de la imagen */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55); /* Sombra para dar profundidad */
+  flex-shrink: 0; /* Evita que se aplaste por falta de ancho */
+} /* Cierra .marco-giro */
+
+.marco-giro img { /* Imagen dentro de cada marco giratorio */
+  width: 100%; /* Cubre todo el ancho del marco */
+  height: 100%; /* Cubre todo el alto del marco */
+  object-fit: cover; /* Recorta la foto sin deformarla */
+  display: block; /* Evita espacios extra debajo de la imagen */
+} 
+
+.marco-giro-1 img { /* Aplica giro continuo en sentido horario a la primera imagen */
+  animation: girarHorario 14s linear infinite; /* Gira 360 grados cada 14 segundos sin detenerse */
+} 
+
+.marco-giro-2 { /* Tamaño ligeramente mayor para la imagen central */
+  width: 240px; /* Ancho mayor para destacar la pieza central */
+  height: 240px; /* Alto mayor acorde al ancho */
+  border-color: #ff4d4d; /* Borde en rojo más claro para diferenciarla */
+} 
+
+.marco-giro-2 img { /* Aplica giro continuo en sentido antihorario a la segunda imagen */
+  animation: girarAntihorario 16s linear infinite; /* Gira -360 grados cada 16 segundos sin detenerse */
+} 
+
+.marco-giro-3 img { /* Aplica giro continuo en sentido horario a la tercera imagen */
+  animation: girarHorario 18s linear infinite; /* Gira 360 grados cada 18 segundos sin detenerse */
+} 
+
+@keyframes girarHorario { /* Animación CSS que gira una imagen de 0 a 360 grados */
+  from { /* Estado inicial del giro */
+    transform: rotate(0deg); /* Sin rotación al iniciar */
+  } /* Cierra from */
+  to { /* Estado final del giro */
+    transform: rotate(360deg); /* Vuelta completa en sentido horario */
+  } /* Cierra to */
+} /* Cierra @keyframes girarHorario */
+
+@keyframes girarAntihorario { /* Animación CSS que gira una imagen de 0 a -360 grados */
+  from { /* Estado inicial del giro */
+    transform: rotate(0deg); /* Sin rotación al iniciar */
+  } /* Cierra from */
+  to { /* Estado final del giro */
+    transform: rotate(-360deg); /* Vuelta completa en sentido antihorario */
+  } /* Cierra to */
+} /* Cierra @keyframes girarAntihorario */
+
+/* TÍTULOS DE SECCIÓN COMPARTIDOS  */
+.titulo-seccion { /* Encabezado centrado usado en varias secciones */
+  text-align: center; /* Centra el texto horizontalmente */
+  margin-bottom: 40px; /* Espacio inferior antes del contenido de la sección */
+  padding: 0 20px; /* Margen lateral en pantallas pequeñas */
+} 
+
+.titulo-seccion h2 { /* Título <h2> de cada sección */
+  font-size: 2rem; /* Tamaño del subtítulo de sección */
+  font-weight: 300; /* Trazo delgado minimalista */
+  letter-spacing: 1px; /* Espaciado sutil entre letras */
+  margin-bottom: 8px; /* Separación con el párrafo descriptivo */
+  color: #ffffff; /* Color blanco en el título de sección */
+} 
+
+.titulo-seccion p { /* Descripción corta debajo del <h2> */
+  color: #888888; /* Color gris suave para la descripción */
+  font-size: 0.95rem; /* Tamaño de letra suave */
+} 
 
 /*  SECCIÓN CARRUSEL  */
 /* color de fondo de la sección, tamaño de tarjetas (.tag) y velocidad de animación (35s) */
